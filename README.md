@@ -1,22 +1,16 @@
 <div align="center">
 
-# 🏎️ MindDrift
+# MindDrift
 
 **Üretken Yapay Zeka ile Çalışan 3D Tahmin Oyunu**
 
 Klasik arcade sürüş mekaniklerini modern üretken yapay zeka ile birleştiren, web tabanlı etkileşimli bir simülasyon.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-
 </div>
 
 ---
 
-## 📖 Hakkında
+## Hakkında
 
 MindDrift, kullanıcının aklından bir nesne tutması ve 3D bir dünyada araba sürerek yapay zekanın sorularını cevaplaması üzerine kurulu bir tahmin oyunudur. Kullanıcı, pist üzerindeki karar bölgelerinden geçerek arabayı yönlendirir ve her soruya **Evet / Hayır / Kısmen** şeklinde cevap verir.
 
@@ -24,7 +18,7 @@ Oyunun sonunda yapay zeka, verilen cevapları analiz ederek nesneyi tahmin eder 
 
 ---
 
-## ✨ Özellikler
+## Özellikler
 
 - **Sürüş ile cevaplama** — Soruları klavyeyle değil, arabayı yönlendirerek cevaplarsınız.
 - **Canlı 3D üretim** — Yapay zeka, tahmin ettiği nesnenin Three.js kodunu çalışma anında üretir ve sahneyi render eder.
@@ -34,7 +28,7 @@ Oyunun sonunda yapay zeka, verilen cevapları analiz ederek nesneyi tahmin eder 
 
 ---
 
-## 🎮 Kontroller
+## Kontroller
 
 | Tuş | Anlamı |
 | --- | --- |
@@ -44,7 +38,7 @@ Oyunun sonunda yapay zeka, verilen cevapları analiz ederek nesneyi tahmin eder 
 
 ---
 
-## ⚙️ Nasıl Çalışır?
+## Nasıl Çalışır?
 
 1. Oyun başladığında backend, sabit 15 soruluk seti döner (`/start-game`).
 2. Kullanıcı pisti sürerek her soruyu cevaplar; cevaplar toplanır.
@@ -56,7 +50,7 @@ Oyunun sonunda yapay zeka, verilen cevapları analiz ederek nesneyi tahmin eder 
 
 ---
 
-## 🧱 Teknoloji Yığını
+## Teknoloji Yığını
 
 **Frontend**
 - Vanilla JavaScript (ES Modules, import map — build adımı yok)
@@ -72,7 +66,7 @@ Oyunun sonunda yapay zeka, verilen cevapları analiz ederek nesneyi tahmin eder 
 
 ---
 
-## 📁 Proje Yapısı
+## Proje Yapısı
 
 ```
 MindDrift/
@@ -96,7 +90,7 @@ MindDrift/
 
 ---
 
-## 🚀 Kurulum
+## Kurulum
 
 ### Gereksinimler
 - Python 3.10+
@@ -152,7 +146,7 @@ Ardından tarayıcıdan `http://localhost:5500` adresine gidin. (VS Code kullan�
 
 ---
 
-## 📬 İletişim
+## İletişim
 
 - **E-posta:** numanarifdeniz@gmail.com
 - **GitHub:** [github.com/numanarif0](https://github.com/numanarif0)
